@@ -14,4 +14,6 @@ Login As Username --And password
 Step 6
 #[vijay@localhost ~]$
 than make CMD prompt command for Linux 
+<img width="647" height="415" alt="image" src="https://github.com/user-attachments/assets/a9e3e5a8-99b3-4d65-8756-4bb2ff1e94c9" />
+
 
